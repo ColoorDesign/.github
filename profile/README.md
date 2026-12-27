@@ -13,12 +13,6 @@
 https://github.com/user-attachments/assets/9dd0312e-4f5b-4983-9324-a4db605959c0
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ColoorDesign/.github/main/profile/assets/01-Compare.webp" width="32%" alt="Compare two color palettes on a hotel website">
-  <img src="https://raw.githubusercontent.com/ColoorDesign/.github/main/profile/assets/02-Feedback.webp" width="32%" alt="Pin feedback to the part of the design you want to change">
-  <img src="https://raw.githubusercontent.com/ColoorDesign/.github/main/profile/assets/03-Guide.webp" width="32%" alt="Share the selected palette in a PDF color guide">
-</p>
-
-<p align="center">
   <a href="https://coloor.design/">Website</a> &nbsp;·&nbsp;
   <a href="https://coloor.design/tools">All tools</a> &nbsp;·&nbsp;
   <a href="https://coloor.design/pricing">Pricing</a> &nbsp;·&nbsp;

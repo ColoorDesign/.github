@@ -10,7 +10,7 @@
   <a href="https://coloor.design/color-visualizer">Preview your colors</a>
 </p>
 
-https://github.com/user-attachments/assets/9dd0312e-4f5b-4983-9324-a4db605959c0
+https://github.com/user-attachments/assets/604abe14-c5b3-4e8d-baf9-24883f63bbf7
 
 <p align="center">
   <a href="https://coloor.design/">Website</a> &nbsp;·&nbsp;

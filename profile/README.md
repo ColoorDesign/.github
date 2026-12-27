@@ -10,6 +10,8 @@
   <a href="https://coloor.design/color-visualizer">Preview your colors</a>
 </p>
 
+https://github.com/user-attachments/assets/9dd0312e-4f5b-4983-9324-a4db605959c0
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/ColoorDesign/.github/main/profile/assets/01-Compare.webp" width="32%" alt="Compare two color palettes on a hotel website">
   <img src="https://raw.githubusercontent.com/ColoorDesign/.github/main/profile/assets/02-Feedback.webp" width="32%" alt="Pin feedback to the part of the design you want to change">
